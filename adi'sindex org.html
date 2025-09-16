@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ADI CHEATS</title>
+<style>
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        :root {
+            --primary-red: #ff3333;
+            --dark-bg: #1a1a1a;
+            --darker-bg: #0f0f0f;
+            --text-color: #ffffff;
+            --glow-color: rgba(255, 51, 51, 0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: uppercase;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: rgba(15, 15, 15, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px var(--glow-color);
+            animation: floatHeader 3s ease-in-out infinite;
+        }
+
+        @keyframes floatHeader {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .nav-links a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            text-shadow: 0 0 8px var(--glow-color);
+            position: relative;
+            padding: 0.75rem 1.5rem;
+            background: linear-gradient(90deg, transparent, rgba(255, 51, 51, 0.15), transparent);
+            background-size: 200% 100%;
+            background-position: 100% 0;
+            border-radius: 8px;
+            letter-spacing: 2px;
+            border: 1px solid rgba(255, 51, 51, 0.1);
+            backdrop-filter: blur(5px);
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 120px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-red);
+            text-shadow: 0 0 15px var(--glow-color);
+            transform: scale(1.1);
+            background-position: 0 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--primary-red);
+            transform: translateX(-50%);
+            transition: width 0.3s ease;
+            box-shadow: 0 0 10px var(--glow-color);
+        }
+
+        .nav-links a:hover::after {
+            width: 80%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            animation: logoFloat 4s ease-in-out infinite;
+        }
+
+        @keyframes logoFloat {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-8px) rotate(2deg); }
+        }
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            filter: drop-shadow(0 0 10px var(--glow-color));
+            animation: pulse 2s infinite;
+        }
+
+        .logo img:hover {
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 15px var(--glow-color));
+        }
+
+        @keyframes pulse {
+            0% { filter: drop-shadow(0 0 10px var(--glow-color)); }
+            50% { filter: drop-shadow(0 0 15px var(--glow-color)); }
+            100% { filter: drop-shadow(0 0 10px var(--glow-color)); }
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            text-shadow: 0 0 8px var(--glow-color);
+            position: relative;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(90deg, transparent, rgba(255, 51, 51, 0.15), transparent);
+            background-size: 200% 100%;
+            background-position: 100% 0;
+            border-radius: 8px;
+            letter-spacing: 1px;
+            border: 1px solid rgba(255, 51, 51, 0.1);
+            backdrop-filter: blur(5px);
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 100px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-red);
+            text-shadow: 0 0 15px var(--glow-color);
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 1rem;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            color: var(--primary-red);
+            text-shadow: 0 0 20px var(--glow-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem 2rem;
+            background: linear-gradient(90deg, transparent, rgba(255, 51, 51, 0.2), transparent);
+            color: var(--text-color);
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s;
+            box-shadow: 0 0 15px var(--glow-color);
+            min-width: 180px;
+            min-height: 48px;
+            border: 1px solid var(--primary-red);
+            text-shadow: 0 0 8px var(--glow-color);
+            backdrop-filter: blur(5px);
+            letter-spacing: 2px;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 25px var(--glow-color);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-red);
+            font-size: 2.5rem;
+            text-shadow: 0 0 15px var(--glow-color);
+        }
+
+        .projects {
+            padding: 5rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background-color: var(--darker-bg);
+            padding: 1.5rem;
+            border-radius: 10px;
+            transition: all 0.3s;
+            box-shadow: 0 0 10px var(--glow-color);
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px var(--glow-color);
+        }
+
+        .project-card h3 {
+            color: var(--primary-red);
+            margin-bottom: 1rem;
+            text-shadow: 0 0 10px var(--glow-color);
+        }
+
+        .price {
+            font-size: 1.5rem;
+            color: var(--primary-red);
+            margin: 1rem 0;
+            text-shadow: 0 0 10px var(--glow-color);
+        }
+
+        .about-us {
+            padding: 5rem 1rem;
+            background-color: var(--darker-bg);
+            text-align: center;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .team-member {
+            padding: 1.5rem;
+            background-color: var(--dark-bg);
+            border-radius: 10px;
+            box-shadow: 0 0 15px var(--glow-color);
+        }
+
+        footer {
+            background-color: var(--darker-bg);
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 -2px 20px var(--glow-color);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="loading-screen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: var(--darker-bg); display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 9999; transition: opacity 0.5s ease-out;">
+<div style="width: 100px; height: 100px; margin-bottom: 20px; position: relative;">
+<img alt="Discord Logo" src="images\high-1742067358.webp" style="width: 100%; height: 100%; filter: drop-shadow(0 0 20px var(--glow-color)); animation: pulse 2s infinite;"/>
+</div>
+<div style="width: 200px; height: 4px; background: rgba(255, 255, 255, 0.1); border-radius: 2px; overflow: hidden;">
+<div id="loading-bar" style="width: 0%; height: 100%; background: var(--primary-red); transition: width 0.3s ease-out;"></div>
+</div>
+</div>
+<canvas id="particles"></canvas>
+<header style="opacity: 0; transition: opacity 0.5s ease-out; background-color: rgba(15, 15, 15, 0.6); backdrop-filter: blur(15px); padding: 1rem; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 4px 30px var(--glow-color); animation: floatHeader 3s ease-in-out infinite; border: 1px solid rgba(255, 51, 51, 0.1); border-radius: 0 0 15px 15px;">
+<nav style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
+<div class="logo" style="display: flex; align-items: center; animation: logoFloat 4s ease-in-out infinite;">
+<img alt="C++ Projects Logo" src="images\logo.svg" style="height: 40px; width: auto; transition: all 0.3s; filter: drop-shadow(0 0 10px var(--glow-color));"/>
+<h1 style="margin-left: 15px; font-size: 24px; color: var(--primary-red); text-shadow: 0 0 10px var(--glow-color); transition: all 0.3s;">ADI CHEATS</h1>
+</div>
+<div class="nav-links" style="display: flex; gap: 2rem;">
+<a href="/" style="color: var(--text-color); text-decoration: none; transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); text-shadow: 0 0 8px var(--glow-color); position: relative; padding: 0.5rem 1rem; background: linear-gradient(90deg, transparent, rgba(255, 51, 51, 0.15), transparent); background-size: 200% 100%; background-position: 100% 0; border-radius: 8px; letter-spacing: 1px; border: 1px solid rgba(255, 51, 51, 0.1); backdrop-filter: blur(5px);">HOME</a>
+<a href="#projects">RESOURCES</a>
+<a href="/premium" style="color: var(--text-color); text-decoration: none; transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); text-shadow: 0 0 8px var(--glow-color); position: relative; padding: 0.5rem 1rem; background: linear-gradient(90deg, var(--primary-red), #ff6666); background-size: 200% 100%; background-position: 100% 0; border-radius: 8px; letter-spacing: 1px; border: 1px solid rgba(255, 51, 51, 0.1); backdrop-filter: blur(5px);">PREMIUM</a>
+<a href="/youtube">YOUTUBE</a>
+<a href="https://discord.gg/4Te6rbff" style="color: var(--text-color); text-decoration: none; transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); text-shadow: 0 0 8px var(--glow-color); position: relative; padding: 0.5rem 1rem; background: linear-gradient(90deg, #7289DA, #5865F2); background-size: 200% 100%; background-position: 100% 0; border-radius: 8px; letter-spacing: 1px; border: 1px solid rgba(255, 51, 51, 0.1); backdrop-filter: blur(5px);" target="_blank">DISCORD</a>
+<a href="/about">ABOUT US</a>
+</div>
+</nav>
+</header>
+<section class="hero">
+<div class="hero-content">
+<h1>ADI CHEATS</h1>
+<p>DISCOVER FREE RESOURCES BY ADII TO BOOST YOUR SKILLS AND PRODUCTIVITY—FROM CODING TUTORIALS TO DESIGN ASSETS, ACCESS HIGH-QUALITY TOOLS AT NO COST!</p>
+<a class="btn" href="#projects">EXPLORE RESOURCES</a>
+</div>
+</section>
+<section class="projects" id="projects">
+<h2 class="section-title">FREE RESOURCES</h2>
+<div class="project-grid">
+<div class="project-card">
+<h3>C# ALL BASIC RESOURCES</h3>
+<p>ACCESS ALL ESSENTIAL C# RESOURCES TO BUILD A BASIC PANEL—INCLUDING AOB INJECTION METHODS, MEMORY.DLL, DLL INJECTION, KEYAUTH.CS, AND INTERNET BLOCK/UNBLOCK FUNCTIONALITY!</p>
+<p> Rar Password: 1</p>
+<div class="price">ENJOY C# FREE RESOURCES</div>
+<a class="btn" href="https://github.com/AdiiGODD/RESOURCES/raw/refs/heads/main/C%23%20ALL%20BASIC%20RESOURCES.rar">DOWNLOAD NOW</a>
+</div>
+<div class="project-card">
+<h3>FREE FIRE IL2CPP Dumper</h3>
+<p>FF IL2CPP.CO DUMPER—A POWERFUL TOOL FOR DUMPING GAME LIBRARIES, EXTRACTING OFFSETS, AOB CODES, AND ANALYZING IL2CPP STRUCTURES EFFICIENTLY!</p>
+<p> Rar Password: 1</p>
+<div class="price">ENJOY FREE IL2CPP DUMPER</div>
+<a class="btn" href="https://github.com/AdiiGODD/RESOURCES/raw/refs/heads/main/FF%20libil2cpp%20dumper.rar">DOWNLOAD NOW</a>
+</div>
+<div class="project-card">
+<h3>AOB FINDING RESOURCES</h3>
+<p>ACCESS ALL AOB CODE FINDING RESOURCES—INCLUDING HXD EDITOR SETUP, ARM HEX VALUES, AND 40+ PAID FUNCTION NAMES LIKE SPEED HACK, SNIPER SWITCH, AND MORE!</p>
+<p> Rar Password: 1</p>
+<div class="price">ENJOY PROJECT FOR FREE</div>
+<a class="btn" href="https://github.com/AdiiGODD/RESOURCES/raw/refs/heads/main/CODE%20FINDING%20ALL%20THINGS.rar">DOWNLOAD NOW</a>
+</div>
+<div class="project-card">
+<h3>ARM HEX VALUES – FOR REPLACE</h3>
+<p>GET FREE ARM HEX VALUES FOR AOB EDITING—ENHANCE MEMORY MANIPULATION, CREATE CUSTOM PATCHES, AND MODIFY GAME FUNCTIONS WITH EASE!</p>
+<p> Rar Password: 1</p>
+<div class="price">ENJOY FREE ARM VALUES</div>
+<a class="btn" href="https://github.com/AdiiGODD/RESOURCES/raw/refs/heads/main/Arm%20Hex%20Values.rar">DOWNLOAD NOW</a>
+</div>
+<div class="project-card">
+<h3>Internal Panel Making Resources</h3>
+<p>GET ALL THE ESSENTIAL RESOURCES FOR THE INTERNAL PANEL DEVELOPMENT SERIES—EVERYTHING YOU NEED TO BUILD, IMPLEMENT, AND MAKE THE INTERNAL PANEL FULLY FUNCTIONAL AND OPERATIONAL!</p>
+<p> Rar Password: 1</p>
+<div class="price">ENJOY FREE RESOURCES</div>
+<a class="btn" href="https://github.com/AdiCheats/Internal-Panel-part-1/raw/refs/heads/main/ADI%20CHEATS%20INTERNAL%20REQIREMENT.rar">DOWNLOAD NOW</a>
+</div>
+<!-- <div class="project-card">
+        <h3>GRAPHICS RENDERING ENGINE</h3>
+        <p>POWERFUL RENDERING ENGINE WITH SUPPORT FOR MODERN GRAPHICS APIS AND REAL-TIME EFFECTS.</p>
+        <div class="price">ENJOY PROJECT FOR FREE</div>
+        <a href="#" class="btn">DOWNLOAD NOW</a>
+    </div>
+    <div class="project-card">
+        <h3>CRYPTOGRAPHY TOOLKIT</h3>
+        <p>SECURE ENCRYPTION AND DECRYPTION TOOLS WITH SUPPORT FOR MULTIPLE ALGORITHMS AND PROTOCOLS.</p>
+        <div class="price">ENJOY PROJECT FOR FREE</div>
+        <a href="#" class="btn">DOWNLOAD NOW</a>
+    </div> -->
+</div>
+</section>
+<footer>
+<p>© 2025 ADI CHEATS. ALL RIGHTS RESERVED.</p>
+</footer>
+<script>
+        window.addEventListener('load', () => {
+            const loadingScreen = document.getElementById('loading-screen');
+            const loadingBar = document.getElementById('loading-bar');
+            const header = document.querySelector('header');
+            
+            if (sessionStorage.getItem('hasLoaded')) {
+                loadingScreen.style.display = 'none';
+                header.style.opacity = '1';
+                return;
+            }
+            
+            sessionStorage.setItem('hasLoaded', 'true');
+            let progress = 0;
+            
+            const interval = setInterval(() => {
+                progress += Math.random() * 15;
+                if (progress > 100) progress = 100;
+                loadingBar.style.width = progress + '%';
+                
+                if (progress === 100) {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        loadingScreen.style.opacity = '0';
+                        header.style.opacity = '1';
+                        setTimeout(() => {
+                            loadingScreen.style.display = 'none';
+                        }, 500);
+                    }, 500);
+                }
+            }, 200);
+        });
+
+        const canvas = document.getElementById('particles');
+        const ctx = canvas.getContext('2d');
+
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        const particles = [];
+        const particleCount = 100;
+        const colors = ['#ff3333', '#ffffff'];
+
+        let mouse = {
+            x: width / 2,
+            y: height / 2
+        };
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * width;
+                this.y = Math.random() * height;
+                this.size = Math.random() * 3 + 1;
+                this.speedX = Math.random() * 2 - 1;
+                this.speedY = Math.random() * 1 + 0.5;
+                this.color = colors[Math.floor(Math.random() * colors.length)];
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.y > height) {
+                    this.y = 0;
+                    this.x = Math.random() * width;
+                }
+
+                const dx = mouse.x - this.x;
+                const dy = mouse.y - this.y;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+
+                if (distance < 100) {
+                    this.speedX += dx * 0.001;
+                    this.speedY += dy * 0.001;
+                }
+
+                this.speedX = Math.min(Math.max(this.speedX, -2), 2);
+                this.speedY = Math.min(Math.max(this.speedY, -2), 2);
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.shadowBlur = 15;
+                ctx.shadowColor = this.color;
+                ctx.fill();
+                ctx.shadowBlur = 0;
+            }
+        }
+
+        function init() {
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, width, height);
+            
+            particles.forEach(particle => {
+                particle.update();
+                particle.draw();
+            });
+            
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('mousemove', (e) => {
+            mouse.x = e.x;
+            mouse.y = e.y;
+        });
+
+        window.addEventListener('resize', () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        });
+
+        init();
+        animate();
+    </script>
+</body>
+</html>
